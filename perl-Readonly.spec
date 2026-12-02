@@ -3,10 +3,10 @@
 Summary:	Facility for creating read-only scalars, arrays, hashes
 Name:		perl-%{modname}
 Version:	2.05
-Release:	2
+Release:	3
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Readonly
 Source0:	ftp://ftp.perl.org:21/pub/CPAN/modules/by-module/%{modname}/%{modname}-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	perl(CPAN::Meta)
